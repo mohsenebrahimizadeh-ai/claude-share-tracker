@@ -1,7 +1,7 @@
 {
-  "weekReset": "2026-12-04T07:00:00+01:00",
+  "weekReset": "2026-12-23T22:00:00+00:00",
   "weeklyLimitUsd": 4000,
-  "share": 0.5,
+  "share": 0.17,
   "myWeeklyBudgetUsd": null,
   "ccusageVersion": "19"
 }
