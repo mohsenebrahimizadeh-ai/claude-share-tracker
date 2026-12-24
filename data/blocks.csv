@@ -10,4 +10,4 @@ start,end,cost,input,output,cacheWrite,cacheRead,total,models
 2026-12-24T00:00:00.000Z,2026-12-24T04:59:01.000Z,12.2106,306,117209,1169903,21398888,22686306,claude-opus-5-5 claude-opus-5-6 claude-haiku-5-5
 2026-12-24T05:00:00.000Z,2026-12-24T09:59:55.647Z,385.689,7152,3875610,40581637,797785713,842250112,claude-opus-5-5 claude-opus-5-6 claude-sonnet-5-5 claude-sonnet-5-6 claude-fable-5-2 claude-haiku-5-5
 2026-12-24T10:00:00.000Z,2026-12-24T14:59:58.607Z,342.0426,6794,4082155,33762532,776955578,814807059,claude-sonnet-5-5 claude-opus-5-6 claude-haiku-5-5 claude-opus-5-5
-2026-12-24T15:00:00.000Z,2026-12-24T19:57:56.009Z,338.6185,5448,3046960,27385793,694525529,724963730,claude-opus-5-5 claude-opus-5-6 claude-haiku-5-5 claude-sonnet-5-5 claude-opus-4-8
+2026-12-24T15:00:00.000Z,2026-12-24T19:59:36.972Z,339.3766,5466,3054398,27401228,696380110,726841202,claude-opus-5-5 claude-opus-5-6 claude-haiku-5-5 claude-sonnet-5-5 claude-opus-4-8
